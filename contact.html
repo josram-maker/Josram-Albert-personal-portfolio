@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact | Joshua Albert Mwendwa</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="https://cloudflare.com" />
+</head>
+<body>
+  <header>
+    <nav class="navbar">
+      <a href="index.html" class="logo">
+        <img src="images/profile.png" onerror="this.onerror=null; this.src='profile.png';" alt="Joshua Albert" class="logo-avatar" />
+        JOS RAM<span>.</span>
+      </a>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="skills.html">Expertise</a></li>
+        <li><a href="portfolio.html">Projects & Ventures</a></li>
+        <li><a href="cv.html">CV</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <div class="hamburger" id="hamburger"><i class="fas fa-bars"></i></div>
+    </nav>
+  </header>
+
+  <main class="container">
+    <div class="section-header">
+      <span class="section-tag">Let's Connect</span>
+      <h1>Let's Create Something Meaningful</h1>
+      <p style="color: var(--text-muted); max-width: 620px; margin-top: 0.5rem;">
+        Reach out directly via any quick link below, or compose a message using the form to send it straight to my WhatsApp or Email.
+      </p>
+    </div>
+
+    <div class="contact-grid">
+      <a href="tel:+254748665985" class="contact-card">
+        <div class="contact-icon"><i class="fas fa-phone-alt"></i></div>
+        <h3>Phone</h3>
+        <p>+254 748 665 985</p>
+        <span class="card-meta">Tap to Call</span>
+      </a>
+
+      <a href="https://wa.me." target="_blank" rel="noopener noreferrer" class="contact-card whatsapp">
+        <div class="contact-icon"><i class="fab fa-whatsapp"></i></div>
+        <h3>WhatsApp</h3>
+        <p>0748 665 985</p>
+        <span class="card-meta" style="color: #25d366;">Quick Chat</span>
+      </a>
+
+      <a href="mailto:albertjoshua249@gmail.com" class="contact-card">
+        <div class="contact-icon"><i class="fas fa-envelope"></i></div>
+        <h3>Email</h3>
+        <p>albertjoshua249@gmail.com</p>
+        <span class="card-meta">Direct Email</span>
+      </a>
+
+      <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" class="contact-card">
+        <div class="contact-icon"><i class="fab fa-linkedin-in"></i></div>
+        <h3>LinkedIn</h3>
+        <p>Joshua Albert</p>
+        <span class="card-meta">View Profile</span>
+      </a>
+
+      <a href="https://github.io" target="_blank" rel="noopener noreferrer" class="contact-card">
+        <div class="contact-icon"><i class="fab fa-github"></i></div>
+        <h3>GitHub</h3>
+        <p>josram-maker</p>
+        <span class="card-meta">View GitHub</span>
+      </a>
+    </div>
+
+    <section class="form-wrapper">
+      <div class="form-header">
+        <span class="section-tag">Instant Message Builder</span>
+        <h2>Send a Direct Inquiry</h2>
+        <p>Fill in your details below and choose whether to launch WhatsApp or your Email app with your message ready to send.</p>
+      </div>
+
+      <form id="contact-form" class="contact-form" novalidate>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="sender-name">Your Name *</label>
+            <input type="text" id="sender-name" placeholder="e.g., Jane Mwangi" required />
+          </div>
+
+          <div class="form-group">
+            <label for="inquiry-topic">Subject / Inquiry Type *</label>
+            <select id="inquiry-topic">
+              <option value="Cybersecurity & IT Support">Cybersecurity & IT Support</option>
+              <option value="Nexa Designs (Graphics & Branding)">Nexa Designs (Graphics & Branding)</option>
+              <option value="The Eidolon Archive (Books)">The Eidolon Archive (Books)</option>
+              <option value="Josram Enterprise / Business">Josram Enterprise / Business</option>
+              <option value="General Collaboration">General Collaboration</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="sender-message">Your Message *</label>
+          <textarea id="sender-message" rows="5" placeholder="Write your project details, inquiry, or message here..." required></textarea>
+        </div>
+
+        <p id="form-feedback" class="form-feedback" aria-live="polite"></p>
+
+        <div class="form-actions">
+          <button type="button" id="send-whatsapp" class="btn btn-whatsapp">
+            <i class="fab fa-whatsapp"></i> Send via WhatsApp
+          </button>
+          <button type="button" id="send-email" class="btn btn-primary">
+            <i class="fas fa-envelope"></i> Send via Email
+          </button>
+        </div>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; <span id="year"></span> Joshua Albert Mwendwa | JOS RAM. All Rights Reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
